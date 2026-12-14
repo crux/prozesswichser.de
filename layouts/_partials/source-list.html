@@ -1,0 +1,20 @@
+{{- /*
+Renders the sources a page cites, by id from data/sources.yaml.
+An unknown id stops the build, so a typo cannot ship.
+Each link reports a click to Umami as event "source".
+*/ -}}
+{{- with .ids }}
+<h2>{{ T "sources_heading" }}</h2>
+<ol class="sources">
+  {{- range . }}
+  {{- $s := index hugo.Data.sources . }}
+  {{- if not $s }}{{ errorf "data/sources.yaml has no source with id %q" . }}{{ end }}
+  {{- $url := cond (and (eq site.Language.Lang "de") (isset $s "url_de")) $s.url_de $s.url }}
+  <li>
+    <a href="{{ $url }}" data-umami-event="source" data-umami-event-id="{{ . }}">{{ $s.title }}</a>
+    <span class="src-meta">{{ $s.author }}, {{ $s.year }}</span>
+    {{- with index $s.note site.Language.Lang }}<span class="src-note">{{ . }}</span>{{ end }}
+  </li>
+  {{- end }}
+</ol>
+{{- end }}

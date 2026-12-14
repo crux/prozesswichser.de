@@ -1,0 +1,35 @@
+{{ define "main" }}
+<section class="hero wrap">
+  <h1 class="poster">{{ .Params.headline | safeHTML }}</h1>
+  <div class="hero-row">
+    <p class="lead">{{ .Params.intro | safeHTML }}</p>
+    {{ partial "dictionary.html" . }}
+  </div>
+</section>
+
+{{ partial "manifesto.html" . }}
+
+<section id="myths" class="wrap block">
+  <h2 class="poster poster-m">{{ T "myths_heading" | safeHTML }}</h2>
+  <div class="cards">
+    {{- range (where site.RegularPages "Section" "myths").ByWeight }}
+    {{ partial "myth-card.html" . }}
+    {{- end }}
+  </div>
+</section>
+
+<section id="xp" class="xp">
+  <div class="wrap block xp-row">
+    <div class="xp-text">
+      <h2 class="poster poster-m">{{ T "xp_heading" | safeHTML }}</h2>
+      <p>{{ .Params.xp_intro | safeHTML }}</p>
+      <ul class="chips" aria-label="{{ T "xp_values_label" }}">
+        {{- range .Params.xp_values }}<li>{{ . }}</li>{{ end }}
+      </ul>
+    </div>
+    <ol class="practices">
+      {{- range .Params.xp_practices }}<li>{{ . }}</li>{{ end }}
+    </ol>
+  </div>
+</section>
+{{ end }}

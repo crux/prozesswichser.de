@@ -1,0 +1,13 @@
+{{- /* The four values of the Agile Manifesto, from data/manifesto.yaml, in the page's language. */ -}}
+{{- $m := index hugo.Data.manifesto site.Language.Lang }}
+<section class="manifesto">
+  <div class="wrap block">
+    <h2 class="kicker">{{ T "manifesto_kicker" }}</h2>
+    <div class="values">
+      {{- range $m.values }}
+      <p><span class="left">{{ .left }}</span> <span class="right">{{ T "manifesto_over" }} {{ .right }}</span></p>
+      {{- end }}
+    </div>
+    <p class="manifesto-note">{{ T "q_open" }}{{ $m.closing }}{{ T "q_close" }} {{ $m.note }} - <a href="{{ $m.url }}">{{ $m.cite }}</a></p>
+  </div>
+</section>

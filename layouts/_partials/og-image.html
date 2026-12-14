@@ -1,0 +1,37 @@
+{{- /*
+Returns the link-preview image (1200x630) for a page.
+Hugo draws it at build time: no extra tools, no external service.
+Myth pages show their address, the claim and the short answer.
+Other pages show the slogan.
+images.Text wraps at the image width minus 20 px, so each text
+block goes onto its own narrow panel first. The panels then go
+onto the base image with a margin on both sides.
+*/ -}}
+{{- $base := resources.Get "og/base.png" }}
+{{- $font := resources.Get "og/Anton-Regular.ttf" }}
+{{- $ink := "#0a0a0a" }}
+{{- $address := printf "prozesswichser.de%s" (strings.TrimSuffix "/" .RelPermalink) }}
+{{- $small := "" }}
+{{- $big := T "og_slogan" }}
+{{- if eq .Type "myths" }}
+  {{- if .IsPage }}
+    {{- $small = printf "%s%s%s" (T "q_open") .Title (T "q_close") }}
+    {{- $big = .Params.card | default .Params.reply }}
+  {{- end }}
+{{- else if not .IsHome }}
+  {{- $small = .Title }}
+{{- end }}
+{{- $filters := slice }}
+{{- $filters = $filters | append (images.Text (upper $address) (dict "font" $font "size" 34 "color" $ink "x" 64 "y" 48)) }}
+{{- with $small }}
+  {{- $panel := $base.Crop "1092x120 TopLeft" | images.Filter (images.Text (upper .) (dict "font" $font "size" 42 "color" $ink "x" 0 "y" 0 "linespacing" 6)) }}
+  {{- $filters = $filters | append (images.Overlay $panel 64 128) }}
+{{- end }}
+{{- /* Shrink long answers so they fit in at most three lines above the footer. */}}
+{{- $n := strings.RuneCount $big }}
+{{- $size := cond (le $n 30) 104 (cond (le $n 48) 84 72) }}
+{{- $bigPanel := $base.Crop "1092x300 TopLeft" | images.Filter (images.Text (upper $big) (dict "font" $font "size" $size "color" $ink "x" 0 "y" 0 "linespacing" 4)) }}
+{{- $filters = $filters | append (images.Overlay $bigPanel 64 (cond (eq $small "") 150 236)) }}
+{{- $filters = $filters | append (images.Text (upper (T "og_footer")) (dict "font" $font "size" 30 "color" $ink "x" 64 "y" 562)) }}
+{{- $img := $base | images.Filter $filters }}
+{{- return $img }}

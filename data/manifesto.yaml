@@ -1,0 +1,32 @@
+# The four values of the Agile Manifesto, verbatim.
+# English: https://agilemanifesto.org/
+# German (official translation): https://agilemanifesto.org/iso/de/manifesto.html
+# Checked against the live pages on 2026-12-14. Do not edit the wording.
+en:
+  values:
+    - left: Individuals and interactions
+      right: processes and tools
+    - left: Working software
+      right: comprehensive documentation
+    - left: Customer collaboration
+      right: contract negotiation
+    - left: Responding to change
+      right: following a plan
+  closing: That is, while there is value in the items on the right, we value the items on the left more.
+  note: "Nowhere does it say: release trains, story points, or a two-day certificate."
+  cite: Manifesto for Agile Software Development, 2001
+  url: https://agilemanifesto.org/
+de:
+  values:
+    - left: Individuen und Interaktionen
+      right: Prozesse und Werkzeuge
+    - left: Funktionierende Software
+      right: umfassende Dokumentation
+    - left: Zusammenarbeit mit dem Kunden
+      right: Vertragsverhandlung
+    - left: Reagieren auf Veränderung
+      right: das Befolgen eines Plans
+  closing: Das heißt, obwohl wir die Werte auf der rechten Seite wichtig finden, schätzen wir die Werte auf der linken Seite höher ein.
+  note: "Von Release Trains, Story Points oder Zwei-Tage-Zertifikaten steht da nichts."
+  cite: Manifest für Agile Softwareentwicklung, 2001
+  url: https://agilemanifesto.org/iso/de/manifesto.html

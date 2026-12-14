@@ -1,0 +1,30 @@
+nav_myths: Mythen
+nav_xp: XP
+nav_sources: Quellen
+dict_word: "Prozess·wichser, der"
+dict_grammar: Substantiv, derb
+dict_meaning: Jemand, dem der Prozess wichtiger ist als das Ergebnis. Meist zertifiziert.
+manifesto_kicker: Das ganze Manifest. Vier Zeilen.
+manifesto_over: mehr als
+myths_heading: "Im Thread gehört?<br>Link drunter."
+xp_heading: "Was wirklich funktioniert:<br>Extreme Programming"
+xp_values_label: Werte
+claim_label: Die Behauptung
+reply_label: Die kurze Antwort
+argument_label: Das Argument
+sources_heading: Quellen
+sources_page_intro: Jede Behauptung auf dieser Seite nennt ihre Quelle. Das sind die Texte, die sie zitiert.
+all_myths: Alle Mythen
+next_myth: Nächster Mythos
+copy_link: Link kopieren
+copied: Kopiert
+footer_claim: Jede Behauptung auf dieser Seite nennt ihre Quelle.
+impressum: Impressum
+datenschutz: Datenschutz
+not_found_title: "404. Kein Prozess gefunden."
+not_found_text: Diese Seite gibt es nicht. Vielleicht wurde sie durch einen Release Train ersetzt.
+back_home: Zurück zum Anfang
+og_slogan: Menschen vor Prozessen.
+og_footer: Mit Quellen. Ohne Zertifikat.
+q_open: "„"
+q_close: "“"

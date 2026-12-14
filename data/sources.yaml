@@ -1,0 +1,215 @@
+# Every source the site cites. Myth pages refer to these ids in their "sources" list.
+# Each entry was opened and checked on the date in "checked". Quotes on the site
+# must match the source word for word, including punctuation.
+
+agile-manifesto:
+  title: Manifesto for Agile Software Development
+  author: Kent Beck, Mike Beedle, Arie van Bennekum, Alistair Cockburn, Ward Cunningham, Martin Fowler, James Grenning, Jim Highsmith, Andrew Hunt, Ron Jeffries, Jon Kern, Brian Marick, Robert C. Martin, Steve Mellor, Ken Schwaber, Jeff Sutherland, Dave Thomas
+  year: 2001
+  url: https://agilemanifesto.org/
+  url_de: https://agilemanifesto.org/iso/de/manifesto.html
+  checked: 2026-12-14
+  note:
+    en: The four values. Seventeen authors, among them the inventors of XP and of Scrum.
+    de: Die vier Werte. Siebzehn Autoren, darunter die Erfinder von XP und von Scrum.
+
+agile-manifesto-principles:
+  title: Principles behind the Agile Manifesto
+  author: The authors of the Agile Manifesto
+  year: 2001
+  url: https://agilemanifesto.org/principles.html
+  url_de: https://agilemanifesto.org/iso/de/principles.html
+  checked: 2026-12-14
+  note:
+    en: The twelve principles, from "working software is the primary measure of progress" to sustainable pace.
+    de: Die zwölf Prinzipien, von „Funktionierende Software ist das wichtigste Fortschrittsmaß“ bis zum gleichmäßigen Tempo.
+
+agile-manifesto-history:
+  title: "History: The Agile Manifesto"
+  author: Jim Highsmith
+  year: 2001
+  url: https://agilemanifesto.org/history.html
+  checked: 2026-12-14
+  note:
+    en: How seventeen people met at Snowbird, Utah, in February 2001.
+    de: Wie sich im Februar 2001 siebzehn Leute in Snowbird, Utah, trafen.
+
+fowler-2018:
+  title: The State of Agile Software in 2018
+  author: Martin Fowler
+  year: 2018
+  url: https://martinfowler.com/articles/agile-aus-2018.html
+  checked: 2026-12-14
+  note:
+    en: A Manifesto author on the "Agile Industrial Complex" and its habit of imposing process on teams.
+    de: Ein Autor des Manifests über den „Agile Industrial Complex“ und seine Gewohnheit, Teams Prozesse aufzuzwingen.
+
+thomas-2014:
+  title: Agile is Dead (Long Live Agility)
+  author: Dave Thomas
+  year: 2014
+  url: https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html
+  checked: 2026-12-14
+  note:
+    en: A Manifesto author on how the word "agile" became a label for consultants and vendors.
+    de: Ein Autor des Manifests darüber, wie das Wort „agile“ zum Etikett für Berater und Anbieter wurde.
+
+jeffries-dark-scrum:
+  title: Dark Scrum
+  author: Ron Jeffries
+  year: 2016
+  url: https://ronjeffries.com/articles/016-09ff/defense/
+  checked: 2026-12-14
+  note:
+    en: A Manifesto author on Scrum events turned into tools of control. He likes Scrum done right, which makes the critique sting.
+    de: Ein Autor des Manifests über Scrum-Events als Kontrollwerkzeug. Er mag Scrum, wenn man es richtig macht. Umso mehr sitzt die Kritik.
+
+jeffries-abandon-agile:
+  title: Developers Should Abandon Agile
+  author: Ron Jeffries
+  year: 2018
+  url: https://ronjeffries.com/articles/018-01ff/abandon-1/
+  checked: 2026-12-14
+  note:
+    en: Drop the named methods, keep the values, ship tested software every week. Start with something like XP.
+    de: Weg mit den Methoden-Marken, die Werte behalten, jede Woche getestete Software liefern. Anfangen mit etwas wie XP.
+
+jeffries-story-points:
+  title: Story Points Revisited
+  author: Ron Jeffries
+  year: 2019
+  url: https://ronjeffries.com/articles/019-01ff/story-points/Index.html
+  checked: 2026-12-14
+  note:
+    en: The man who may have invented story points, on how they get misused.
+    de: Der Mann, der die Story Points vielleicht erfunden hat, darüber, wie sie missbraucht werden.
+
+jeffries-safe-not-good-enough:
+  title: SAFe - Good But Not Good Enough
+  author: Ron Jeffries
+  year: 2014
+  url: https://ronjeffries.com/xprog/articles/safe-good-but-not-good-enough/
+  checked: 2026-12-14
+  note:
+    en: He took the SAFe course. His verdict - fast food.
+    de: Er hat den SAFe-Kurs gemacht. Sein Urteil - Fast Food.
+
+jeffries-issues-with-safe:
+  title: Issues with SAFe
+  author: Ron Jeffries
+  year: 2014
+  url: https://ronjeffries.com/xprog/articles/issues-with-safe/
+  checked: 2026-12-14
+  note:
+    en: A point-by-point critique. SAFe is top-down, plans big up front and treats release trains as normal.
+    de: Kritik Punkt für Punkt. SAFe ist top-down, plant groß im Voraus und hält Release Trains für normal.
+
+schwaber-unsafe:
+  title: unSAFe at any speed
+  author: Ken Schwaber
+  year: 2013
+  url: https://kenschwaber.wordpress.com/2013/08/06/unsafe-at-any-speed/
+  checked: 2026-12-14
+  note:
+    en: The co-inventor of Scrum on SAFe as RUP with a new label. See also his reply in the comments.
+    de: Der Miterfinder von Scrum über SAFe als RUP mit neuem Etikett. Siehe auch seine Antwort in den Kommentaren.
+
+sutherland-silicon-valley:
+  title: What Silicon Valley Needs
+  author: Jeff Sutherland
+  year: 2015
+  url: https://www.linkedin.com/pulse/what-silicon-valley-needs-jeff-sutherland/
+  checked: 2026-12-14
+  note:
+    en: The other co-inventor of Scrum on SAFe. LinkedIn may ask you to sign in.
+    de: Der andere Miterfinder von Scrum über SAFe. LinkedIn will eventuell eine Anmeldung.
+
+scrum-guide-2020:
+  title: The 2020 Scrum Guide
+  author: Ken Schwaber, Jeff Sutherland
+  year: 2020
+  url: https://scrumguides.org/scrum-guide.html
+  checked: 2026-12-14
+  note:
+    en: The official definition. A "lightweight framework", "purposefully incomplete".
+    de: Die offizielle Definition. Ein „lightweight framework“, „purposefully incomplete“.
+
+scrum-alliance-csm:
+  title: Certified ScrumMaster (CSM)
+  author: Scrum Alliance
+  year: 2026
+  url: https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster
+  checked: 2026-12-14
+  note:
+    en: "16 hours of training, then 50 multiple-choice questions. 37 correct answers pass."
+    de: "16 Stunden Schulung, dann 50 Multiple-Choice-Fragen. Mit 37 richtigen Antworten ist man durch."
+
+strathern-1997:
+  title: "‘Improving ratings’: audit in the British University system"
+  author: Marilyn Strathern
+  year: 1997
+  url: https://gwern.net/doc/statistics/decision/1997-strathern.pdf
+  checked: 2026-12-14
+  note:
+    en: "European Review 5(3), p. 308. The original wording of \"When a measure becomes a target...\", known as Goodhart's law."
+    de: "European Review 5(3), S. 308. Der Originalsatz „When a measure becomes a target …“, bekannt als Goodharts Gesetz."
+
+dora-metrics:
+  title: DORA’s software delivery performance metrics
+  author: Nathen Harvey, DORA
+  year: 2026
+  url: https://dora.dev/guides/dora-metrics/
+  checked: 2026-12-14
+  note:
+    en: The five metrics of the largest research programme on software delivery. Includes a warning against turning them into targets.
+    de: Die fünf Metriken des größten Forschungsprogramms zur Software-Auslieferung. Mit Warnung davor, sie zu Zielen zu machen.
+
+dora-continuous-integration:
+  title: "Capabilities: Continuous integration"
+  author: DORA
+  year: 2026
+  url: https://dora.dev/capabilities/continuous-integration/
+  checked: 2026-12-14
+  note:
+    en: Credits CI to Kent Beck and XP, and links it to deployment frequency, stability and quality.
+    de: Schreibt CI Kent Beck und XP zu und verbindet es mit Auslieferungsfrequenz, Stabilität und Qualität.
+
+dora-small-batches:
+  title: "Capabilities: Working in small batches"
+  author: DORA
+  year: 2026
+  url: https://dora.dev/capabilities/working-in-small-batches/
+  checked: 2026-12-14
+  note:
+    en: Small batches predict delivery performance and organisational performance.
+    de: Kleine Arbeitspakete sagen Auslieferungs- und Unternehmensleistung voraus.
+
+zuill-noestimates:
+  title: The NoEstimates Hashtag
+  author: Woody Zuill
+  year: 2013
+  url: https://zuill.us/WoodyZuill/2013/05/17/the-noestimates-hashtag/
+  checked: 2026-12-14
+  note:
+    en: The man most associated with #NoEstimates on what it means. He is not sure he coined it, and says so.
+    de: Der Mann, mit dem man #NoEstimates verbindet, darüber, was es bedeutet. Ob er es erfunden hat, weiß er selbst nicht, und sagt das auch.
+
+cockburn-williams-2000:
+  title: The Costs and Benefits of Pair Programming
+  author: Alistair Cockburn, Laurie Williams
+  year: 2000
+  url: https://web.eecs.umich.edu/~weimerw/2018-481/readings/pairprogramming.pdf
+  checked: 2026-12-14
+  note:
+    en: "About 15% more time, about 15% fewer defects. One controlled experiment with students, University of Utah, 1999."
+    de: "Etwa 15 % mehr Zeit, etwa 15 % weniger Fehler. Ein kontrolliertes Experiment mit Studierenden, University of Utah, 1999."
+
+beck-xp-explained:
+  title: "Extreme Programming Explained: Embrace Change"
+  author: Kent Beck (2nd edition with Cynthia Andres)
+  year: 1999
+  url: https://www.informit.com/store/extreme-programming-explained-embrace-change-9780321278654
+  checked: 2026-12-14
+  note:
+    en: The book. First edition 1999 with four values, second edition 2004 added respect as the fifth.
+    de: Das Buch. Erste Auflage 1999 mit vier Werten, die zweite Auflage 2004 brachte Respekt als fünften.

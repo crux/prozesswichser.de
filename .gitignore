@@ -1,0 +1,11 @@
+# Build output and Hugo's generated resources
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Secrets: the http.net API key lives here, never in git
+.env
+
+# Local tool settings
+.claude/settings.local.json
+.DS_Store

@@ -1,0 +1,10 @@
+{{ define "main" }}
+<article class="wrap block prose">
+  <h1 class="poster poster-m">{{ .Title }}</h1>
+  <p>{{ T "sources_page_intro" }}</p>
+  {{ .Content }}
+  {{- $ids := slice }}
+  {{- range $id, $s := hugo.Data.sources }}{{ $ids = $ids | append $id }}{{ end }}
+  {{ partial "source-list.html" (dict "ids" $ids) }}
+</article>
+{{ end }}

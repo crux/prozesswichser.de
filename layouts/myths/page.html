@@ -1,0 +1,34 @@
+{{ define "main" }}
+<article class="myth">
+  <header class="myth-head wrap">
+    <p class="label">{{ T "claim_label" }}</p>
+    <h1 class="claim">{{ T "q_open" }}{{ .Title }}{{ T "q_close" }}</h1>
+    <p class="label">{{ T "reply_label" }}</p>
+    <p class="reply">{{ .Params.reply }}</p>
+    <button class="copy" type="button" data-url="{{ .Permalink }}" data-done="{{ T "copied" }}">{{ T "copy_link" }}: <span>{{ strings.TrimPrefix "https://" .Permalink | strings.TrimSuffix "/" }}</span></button>
+  </header>
+  <div class="myth-body">
+    <div class="wrap block prose">
+      <h2>{{ T "argument_label" }}</h2>
+      {{ .Content }}
+      {{ partial "source-list.html" (dict "ids" .Params.sources) }}
+    </div>
+  </div>
+  <nav class="myth-nav wrap" aria-label="{{ T "nav_myths" }}">
+    {{- $all := (where site.RegularPages "Section" "myths").ByWeight }}
+    {{- $next := $all.Next . | default (index $all 0) }}
+    <a href="{{ site.Home.RelPermalink }}#myths">← {{ T "all_myths" }}</a>
+    {{- with $next }}<a href="{{ .RelPermalink }}">{{ T "next_myth" }}: /{{ .Slug }} →</a>{{ end }}
+  </nav>
+</article>
+<script>
+document.querySelectorAll('button.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(b.dataset.url).then(function () {
+      b.textContent = b.dataset.done;
+      if (window.umami) umami.track('copy-link', { url: b.dataset.url });
+    });
+  });
+});
+</script>
+{{ end }}

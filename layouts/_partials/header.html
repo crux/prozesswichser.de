@@ -1,0 +1,22 @@
+<header class="bar wrap">
+  <a class="wordmark" href="{{ site.Home.RelPermalink }}">prozesswichser.de</a>
+  <nav aria-label="Main">
+    <a href="{{ site.Home.RelPermalink }}#myths">{{ T "nav_myths" }}</a>
+    <a href="{{ site.Home.RelPermalink }}#xp">{{ T "nav_xp" }}</a>
+    {{- with site.GetPage "/sources" }}
+    <a href="{{ .RelPermalink }}">{{ T "nav_sources" }}</a>
+    {{- end }}
+    <span class="lang">
+    {{- range hugo.Sites }}
+      {{- $lang := .Language.Lang }}
+      {{- $target := .Home.RelPermalink }}
+      {{- range $.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $target = .RelPermalink }}{{ end }}{{ end }}
+      {{- if eq $lang site.Language.Lang }}
+      <span aria-current="true">{{ .Language.Label }}</span>
+      {{- else }}
+      <a href="{{ $target }}" hreflang="{{ $lang }}">{{ .Language.Label }}</a>
+      {{- end }}
+    {{- end }}
+    </span>
+  </nav>
+</header>

@@ -1,0 +1,112 @@
+/* prozesswichser.de: design "Plakat". Signal yellow, black, poster type. */
+
+@font-face { font-family: Anton; src: url(/fonts/anton-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Inter; src: url(/fonts/inter-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Inter; src: url(/fonts/inter-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: Inter; src: url(/fonts/inter-latin-800-normal.woff2) format("woff2"); font-weight: 800; font-display: swap; }
+
+:root {
+  --ground: #ffe500;
+  --ink: #0a0a0a;
+  --paper: #ffffff;
+  --muted: #2a2a2a;
+  --on-ink-muted: #bdbdbd;
+  --poster: Anton, Impact, "Arial Narrow", sans-serif;
+  --body: Inter, system-ui, sans-serif;
+  --max: 1200px;
+  --pad: clamp(20px, 4vw, 40px);
+}
+
+* { box-sizing: border-box; }
+html { background: var(--ground); color: var(--ink); font-family: var(--body); -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+a { color: inherit; }
+a:hover { color: #3a3a3a; }
+::selection { background: var(--ink); color: var(--ground); }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding-left: var(--pad); padding-right: var(--pad); }
+.block { padding-top: clamp(56px, 8vw, 96px); padding-bottom: clamp(56px, 8vw, 96px); }
+
+.poster { margin: 0; font-family: var(--poster); font-weight: 400; text-transform: uppercase; line-height: 0.9; letter-spacing: -1px; font-size: clamp(64px, 13vw, 184px); }
+.poster-m { font-size: clamp(44px, 7vw, 96px); line-height: 0.95; }
+
+/* Header */
+.bar { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; align-items: center; padding-top: 16px; padding-bottom: 16px; }
+.wordmark { font-family: var(--poster); font-size: 28px; text-transform: uppercase; text-decoration: none; letter-spacing: 0.5px; padding: 8px 0; }
+.bar nav { display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: center; font-size: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+.bar nav a { text-decoration: none; padding: 12px 0; }
+.bar nav a:hover { text-decoration: underline; text-decoration-thickness: 3px; }
+.lang { display: flex; gap: 12px; border-left: 3px solid var(--ink); padding-left: 20px; }
+.lang [aria-current] { padding: 12px 0; text-decoration: underline; text-decoration-thickness: 3px; }
+
+/* Home hero */
+.hero { padding-top: clamp(24px, 4vw, 40px); padding-bottom: clamp(56px, 8vw, 96px); }
+.hero-row { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
+.lead { margin: 0; flex: 1 1 420px; max-width: 620px; font-size: clamp(19px, 2vw, 24px); line-height: 1.4; font-weight: 600; }
+.lead s { text-decoration-thickness: 3px; }
+.dict { flex: 1 1 340px; background: var(--ink); color: var(--paper); padding: 28px 32px; }
+.dict-word { font-family: var(--poster); font-size: 32px; text-transform: uppercase; color: var(--ground); }
+.dict-grammar { margin-top: 4px; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; color: #d8d8d8; }
+.dict p { margin: 12px 0 0; font-size: 18px; line-height: 1.5; }
+
+/* Manifesto band */
+.manifesto { background: var(--ink); color: var(--paper); }
+.kicker { margin: 0 0 40px; font-size: 16px; letter-spacing: 3px; text-transform: uppercase; color: var(--ground); }
+.values { display: flex; flex-direction: column; gap: 24px; }
+.values p { margin: 0; font-family: var(--poster); font-size: clamp(34px, 5vw, 64px); line-height: 1.05; text-transform: uppercase; }
+.values .right { font-family: var(--body); font-size: clamp(16px, 1.6vw, 20px); font-weight: 600; text-transform: none; color: var(--on-ink-muted); }
+.manifesto-note { margin: 40px 0 0; max-width: 760px; font-size: 18px; line-height: 1.5; color: #d8d8d8; }
+.manifesto-note a { color: var(--ground); }
+
+/* Myth cards */
+.cards { margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.card { display: flex; flex-direction: column; gap: 12px; background: var(--paper); border: 3px solid var(--ink); padding: 24px; text-decoration: none; min-height: 200px; transition: transform 80ms ease-out; }
+.card:hover { color: var(--ink); transform: translate(-4px, -4px); box-shadow: 8px 8px 0 var(--ink); }
+.card-slug { font-family: var(--poster); font-size: 36px; text-transform: uppercase; }
+.card-claim { font-size: 18px; font-weight: 800; line-height: 1.3; }
+.card-reply { font-size: 16px; line-height: 1.45; color: var(--muted); }
+
+/* XP */
+.xp { background: var(--paper); border-top: 3px solid var(--ink); border-bottom: 3px solid var(--ink); }
+.xp-row { display: flex; flex-wrap: wrap; gap: 48px; }
+.xp-text { flex: 1 1 380px; }
+.xp-text p { margin: 24px 0 0; max-width: 460px; font-size: 18px; line-height: 1.5; }
+.chips { margin: 32px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { background: var(--ink); color: var(--paper); font-weight: 800; font-size: 16px; letter-spacing: 1px; text-transform: uppercase; padding: 10px 16px; }
+.practices { flex: 1 1 420px; align-self: flex-start; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); column-gap: 24px; }
+.practices li { border-top: 3px solid var(--ink); padding: 16px 0 24px; font-size: 22px; font-weight: 800; }
+
+/* Myth page */
+.myth-head { padding-top: clamp(24px, 4vw, 48px); padding-bottom: clamp(48px, 7vw, 80px); }
+.label { margin: 0 0 8px; font-size: 14px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; }
+.claim { margin: 0 0 40px; font-size: clamp(26px, 3.4vw, 40px); font-weight: 800; line-height: 1.2; max-width: 900px; }
+.reply { margin: 0; font-family: var(--poster); font-weight: 400; text-transform: uppercase; font-size: clamp(52px, 9vw, 128px); line-height: 0.92; letter-spacing: -1px; max-width: 1100px; }
+.copy { margin-top: 40px; font: 800 15px/1 var(--body); letter-spacing: 1px; text-transform: uppercase; background: var(--ink); color: var(--ground); border: 0; padding: 16px 20px; min-height: 48px; cursor: pointer; max-width: 100%; overflow-wrap: anywhere; text-align: left; }
+.copy:hover { background: #333; }
+.copy span { text-transform: none; letter-spacing: 0; }
+.myth-body { background: var(--paper); border-top: 3px solid var(--ink); border-bottom: 3px solid var(--ink); }
+.myth-nav { display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; padding-top: 32px; padding-bottom: 32px; font-weight: 800; font-size: 17px; text-transform: uppercase; letter-spacing: 1px; }
+.myth-nav a { padding: 8px 0; }
+
+/* Running text */
+.prose { font-size: 19px; line-height: 1.6; }
+.prose > * { max-width: 760px; }
+.prose h2 { margin: 56px 0 16px; font-family: var(--poster); font-weight: 400; text-transform: uppercase; font-size: clamp(32px, 4vw, 48px); line-height: 1; letter-spacing: 0; }
+.prose h2:first-child { margin-top: 0; }
+.prose h1 + p, .prose h1 + h2 { margin-top: 40px; }
+.prose blockquote { margin: 32px 0; padding: 4px 0 4px 24px; border-left: 8px solid var(--ground); font-size: 21px; font-weight: 600; }
+.prose blockquote p { margin: 0 0 8px; }
+.prose blockquote cite { display: block; font-style: normal; font-size: 16px; font-weight: 400; }
+.prose a { text-decoration-thickness: 2px; text-underline-offset: 2px; }
+
+.sources { padding-left: 1.4em; }
+.sources li { margin: 0 0 16px; }
+.sources a { font-weight: 800; }
+.src-meta, .src-note { display: block; font-size: 16px; line-height: 1.45; color: var(--muted); }
+
+/* Footer */
+.foot { display: flex; flex-wrap: wrap; gap: 16px 24px; justify-content: space-between; padding-top: 32px; padding-bottom: 40px; font-size: 16px; font-weight: 600; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.foot-links a { padding: 8px 0; }
+
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }

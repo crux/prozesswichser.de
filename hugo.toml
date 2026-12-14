@@ -1,0 +1,33 @@
+baseURL = "https://prozesswichser.de/"
+title = "prozesswichser.de"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[languages.en]
+  label = "EN"
+  locale = "en"
+  weight = 1
+  contentDir = "content/en"
+
+[languages.de]
+  label = "DE"
+  locale = "de"
+  weight = 2
+  contentDir = "content/de"
+
+# Myth pages get short addresses for pasting into threads:
+# /safe/ in English, /de/safe/ in German.
+[permalinks.page]
+  myths = "/:slug/"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params.umami]
+  enabled = true
+  url = "https://umami.v1.vertamob.com/script.js"
+  site_id = "6179c4f1-6793-4cb6-854f-4e464b701a18"
+  # Count visits on the live domain only, not on localhost.
+  domains = "prozesswichser.de"

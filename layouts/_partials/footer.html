@@ -1,0 +1,11 @@
+<footer class="foot wrap">
+  <span>{{ T "footer_claim" }}</span>
+  <span class="foot-links">
+    {{- with site.GetPage "/sources" }}<a href="{{ .RelPermalink }}">{{ T "nav_sources" }}</a>{{ end }}
+    {{- /* Impressum and Datenschutz exist in German only. */}}
+    {{- range where hugo.Sites "Language.Lang" "de" }}
+      {{- with .GetPage "/impressum" }}<a href="{{ .RelPermalink }}">{{ T "impressum" }}</a>{{ end }}
+      {{- with .GetPage "/datenschutz" }}<a href="{{ .RelPermalink }}">{{ T "datenschutz" }}</a>{{ end }}
+    {{- end }}
+  </span>
+</footer>

@@ -1,0 +1,30 @@
+nav_myths: Myths
+nav_xp: XP
+nav_sources: Sources
+dict_word: "Prozess·wichser, der"
+dict_grammar: German, noun, vulgar
+dict_meaning: Someone who cares more about the process than about the result. Usually certified.
+manifesto_kicker: The whole Manifesto. Four lines.
+manifesto_over: over
+myths_heading: "Heard it in a thread?<br>Paste the link."
+xp_heading: "What actually works:<br>Extreme Programming"
+xp_values_label: Values
+claim_label: The claim
+reply_label: The short answer
+argument_label: The argument
+sources_heading: Sources
+sources_page_intro: Every claim on this site links to where it comes from. These are the texts it quotes.
+all_myths: All myths
+next_myth: Next myth
+copy_link: Copy link
+copied: Copied
+footer_claim: Every claim on this site links its source.
+impressum: Impressum
+datenschutz: Privacy (Datenschutz)
+not_found_title: "404. No process found."
+not_found_text: This page does not exist. Maybe it was replaced by a release train.
+back_home: Back to the start
+og_slogan: People over process.
+og_footer: Sources inside. No certificate required.
+q_open: "“"
+q_close: "”"

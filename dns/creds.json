@@ -1,0 +1,10 @@
+{
+  "none": {
+    "TYPE": "NONE"
+  },
+  "http.net": {
+    "TYPE": "HOSTINGDE",
+    "authToken": "$HTTPNET_API_KEY",
+    "baseURL": "https://partner.http.net"
+  }
+}
