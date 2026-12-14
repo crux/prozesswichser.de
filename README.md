@@ -14,7 +14,10 @@ Run `make` to see all targets.
 | `make build` | Builds the site into `public/`. |
 | `make test` | Builds into a temp folder and checks the result. CI runs it before every deploy. |
 | `make clean` | Removes `public/` and Hugo's generated images. |
+| `make dns-lookup` | Asks http.net's nameserver directly with `dig`. No API, no key. `DNS_SERVER=1.1.1.1 make dns-lookup` asks a public resolver instead. |
 | `make dns-check` | Validates the DNS config offline. |
+| `make dns-creds` | Read-only: checks the API key and lists the zones it can see. |
+| `make dns-export` | Read-only: saves the live zone to `dns/x.zone-<time>.txt`, outside git. |
 | `make dns-preview` | Shows what `make dns-push` would change in the live zone. |
 | `make dns-push` | Applies the DNS config to the live zone at http.net. |
 
