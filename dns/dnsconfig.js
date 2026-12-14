@@ -22,11 +22,11 @@ D("prozesswichser.de", REG_NONE, DnsProvider(DSP_HTTPNET),
   {ns_ttl: "86400"},
   DefaultTTL(3600),
 
-  // STAGE 2: point the domain at GitHub Pages. Enable only after GitHub shows the
-  // domain as verified, so nobody else can claim it while it points at GitHub.
-  // GITHUB_PAGES_A.map(function (ip) { return A("@", ip); }),
-  // GITHUB_PAGES_AAAA.map(function (ip) { return AAAA("@", ip); }),
-  // CNAME("www", "crux.github.io."),
+  // The site, on GitHub Pages. Added only after GitHub showed the domain as
+  // verified (2026-12-14), so nobody else could claim it while it points at GitHub.
+  GITHUB_PAGES_A.map(function (ip) { return A("@", ip); }),
+  GITHUB_PAGES_AAAA.map(function (ip) { return AAAA("@", ip); }),
+  CNAME("www", "crux.github.io."),
 
   // Only Let's Encrypt (used by GitHub Pages) may issue certificates for this domain.
   CAA("@", "issue", "letsencrypt.org"),
@@ -37,6 +37,7 @@ D("prozesswichser.de", REG_NONE, DnsProvider(DSP_HTTPNET),
 
   // GitHub domain verification for the account "crux" (github.com/settings/pages).
   // It stops other GitHub accounts from claiming this domain for their Pages sites.
+  // Keep it: GitHub may check it again later.
   TXT("_github-pages-challenge-crux", "02bbd2a0b4d2589b8c89d5a05bf3b6"),
 
   END
